@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#7f0f0f" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Surprise Gift for Soorya</title>
+  <meta name="description" content="A festive surprise gift reveal for Soorya Sathyan" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    // Reduce motion class early to avoid flashing animations
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('reduce-motion');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="assets/images/motifs/mandala.svg" alt="Mandala" class="preloader-mandala" />
+      <div class="preloader-text">Preparing your surprise…</div>
+    </div>
+  </div>
+
+  <!-- Petals / particles canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hero / Splash -->
+  <header id="hero" class="section hero curtains-open" role="banner">
+  <video id="bgVideo" class="bg-video" playsinline muted loop preload="none" poster="assets/images/motifs/mandala.svg"></video>
+
+    <div class="hero-overlay">
+      <div class="decor decor-top-left" aria-hidden="true">
+        <img src="assets/images/motifs/corner-floral.svg" alt="" />
+      </div>
+      <div class="decor decor-top-right" aria-hidden="true">
+        <img src="assets/images/motifs/corner-floral.svg" alt="" />
+      </div>
+
+      <div class="hero-content">
+        <h1 class="heading-script">
+          <span class="small">To</span>
+          <span class="name">Soorya Sathyan</span>
+          <span class="small">With love & surprise</span>
+        </h1>
+
+        <p class="sponsor-line" id="sponsorLine" aria-label="Gift sponsors">
+          A gift sponsored by: 
+          <span class="sponsors" id="sponsors">
+            <span>Achu</span>
+            <span>Vichu</span>
+            <span>Abhi</span>
+            <span>Aishu</span>
+            <span>Anila</span>
+            <span>Akshaya</span>
+            <span>Roshna</span>
+          </span>
+        </p>
+
+        <button id="openGiftBtn" class="cta">Open Gift ✨</button>
+      </div>
+
+      <div class="decor decor-bottom-left" aria-hidden="true">
+        <img src="assets/images/motifs/diya.svg" alt="" />
+      </div>
+      <div class="decor decor-bottom-right" aria-hidden="true">
+        <img src="assets/images/motifs/peacock.svg" alt="" />
+      </div>
+    </div>
+
+    <!-- Curtains for reveal -->
+    <div id="curtainLeft" class="curtain curtain-left" aria-hidden="true"></div>
+    <div id="curtainRight" class="curtain curtain-right" aria-hidden="true"></div>
+  </header>
+
+  
+
+  <!-- Optional sections -->
+  <main id="main" class="section main-content" hidden>
+    <section class="gallery" aria-label="Gallery and Memories">
+      <h3 class="section-title">Memories & Motifs</h3>
+      <div class="gallery-grid">
+        <!-- Placeholder items; replace with real images -->
+        <div class="card"><img src="assets/images/motifs/lotus.svg" alt="Lotus" /><p>Lotus of blessings</p></div>
+        <div class="card"><img src="assets/images/motifs/mandala.svg" alt="Mandala" /><p>Sacred geometry</p></div>
+        <div class="card"><img src="assets/images/motifs/diya.svg" alt="Diya" /><p>Light and grace</p></div>
+      </div>
+    </section>
+
+    <section class="sponsors" aria-label="Sponsor Credits">
+      <h3 class="section-title">Sponsor Credits</h3>
+      <ul class="sponsor-cards" id="sponsorCards" role="list">
+        <li class="sponsor-card">Achu</li>
+        <li class="sponsor-card">Vichu</li>
+        <li class="sponsor-card">Abhi</li>
+        <li class="sponsor-card">Aishu</li>
+        <li class="sponsor-card">Anila</li>
+        <li class="sponsor-card">Akshaya</li>
+        <li class="sponsor-card">Roshna</li>
+      </ul>
+    </section>
+
+    <section class="wishes" aria-label="Blessings and Wishes">
+      <h3 class="section-title">Blessings & Wishes</h3>
+      <form id="wishForm" class="wish-form" autocomplete="off">
+        <input type="text" id="wishInput" name="wish" placeholder="Leave your blessing…" maxlength="120" aria-label="Wish message" />
+        <button type="submit" class="cta small">Send</button>
+      </form>
+      <ul id="wishList" class="wish-list" role="list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed with love • © 2025 Surprise Gift by Friends</p>
+  </footer>
+
+  <script defer src="js/main.js"></script>
+</body>
+</html>

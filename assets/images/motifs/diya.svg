@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffe08a"/>
+      <stop offset="100%" stop-color="#e2b007"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="60" cy="60" rx="50" ry="15" fill="#5a1a1a"/>
+  <path d="M20 60 C30 30, 90 30, 100 60 Z" fill="#7f2d2d" stroke="#e9c46a"/>
+  <path d="M60 25 C50 35, 55 45, 60 50 C65 45, 70 35, 60 25 Z" fill="url(#gold)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" fill="none">
+  <defs>
+    <linearGradient id="petal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ff9aa2"/>
+      <stop offset="100%" stop-color="#ffb7b2"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 15 C50 25, 45 40, 60 50 C75 40, 70 25, 60 15 Z" fill="url(#petal)"/>
+  <path d="M40 25 C30 35, 28 48, 45 55 C50 44, 48 34, 40 25 Z" fill="#ffd1dc"/>
+  <path d="M80 25 C90 35, 92 48, 75 55 C70 44, 72 34, 80 25 Z" fill="#ffd1dc"/>
+  <ellipse cx="60" cy="62" rx="34" ry="6" fill="#2e7d32"/>
+</svg>
